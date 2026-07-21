@@ -1,0 +1,7 @@
+cd C:\AI-Upscaler
+venv\Scripts\activate
+pip install -r backend/requirements.txt
+python backend/main.py
+python frontend/app.py
+
+#End of Process.
